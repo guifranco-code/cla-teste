@@ -1,0 +1,6 @@
+{
+  "name": "CLA Engenharia & Construção",
+  "description": "Sistema Gerencial e Financeiro completo para obras públicas, controle financeiro, medições e análise de fluxo de caixa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
